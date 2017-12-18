@@ -4,7 +4,7 @@ local$  (on your local machine)
 AWS$ (on your master AWS machine)
 ```
 
-1. ** Connect to the server
+** 1. Connect to the server
 
 Example: 
 ```sh
