@@ -38,9 +38,11 @@ Rename the directory as it in the option file.
 
 
 7. Copy Credential
-mkdir ~/SECURITY_FILE/
+```
+AWS$ mkdir ~/SECURITY_FILE/
 local$ scp -i MGLM.pem MGLM.pem ubuntu@ec2-XXX-XXX-XXX-XXX.us-east-2.compute.amazonaws.com:/home/ubuntu/SECURITY_FILE/
 (MGLM.pem should have the permission 400)
+```
 
 8. Change the keypair file name in the ``AWS$ ~/MMGLMAWS/option.sh''.
 ```sh
@@ -50,4 +52,5 @@ security_group_ids="launch-wizard-2" # Check yours
 image_id=ami-82f4dae7 # This keep changing. Check on AWS website. Ubuntu Server 16.04 LTS 
 ```
 9. Run the experiments
-AWS$ ~./main.sh
+AWS$ cd ~/MMGLMAWS
+AWS$ ./main.sh
