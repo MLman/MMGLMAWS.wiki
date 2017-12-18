@@ -52,5 +52,7 @@ security_group_ids="launch-wizard-2" # Check yours
 image_id=ami-82f4dae7 # This keep changing. Check on AWS website. Ubuntu Server 16.04 LTS 
 ```
 9. Run the experiments
+```
 AWS$ cd ~/MMGLMAWS
 AWS$ ./main.sh
+```
