@@ -1,3 +1,7 @@
+In the following instruction, we use local and AWS to inform where the command needs to run.
+local$  (on your local machine)
+AWS$ (on your master AWS machine)
+
 1. Connect to the server
 
 Example: 
